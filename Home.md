@@ -6,6 +6,7 @@ List of Classes:
 AddressEntry class puts each contact as individual instances.
 AddressBook class collects all AddressEntry instances into an ArrayList.
 Menu class displays the menu to the application and process user input.
+AddressBookApplication is where the main method is run.
 
 **[JavaDoc URL](https://github.com/npham22/Pham_AddressBook/blob/1c84abe28190d65a0ab3fb6b3a0c9c13aae6098b/docs/index.html)**
 
