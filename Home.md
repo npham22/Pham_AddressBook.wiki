@@ -8,6 +8,8 @@ AddressBook class collects all AddressEntry instances into an ArrayList.
 Menu class displays the menu to the application and process user input.
 AddressBookApplication is where the main method is run.
 
+The ArrayList is used because it provides the same big O for all operations. Loading is O(n), adding is O(n) due to the sorting, removal is O(n), find is O(n), listing is O(n), and saving is O(n).
+
 **[Section B: JavaDoc URL](https://npham22.github.io/Pham_AddressBook/)**
 
 **[Section C: UML/Design](https://github.com/npham22/Pham_AddressBook/blob/d8b57b34d6b2678c8cfcd44ede3139712c0a9990/docs/Screenshot%202022-02-24%20at%2011-38-37%20Home%20%C2%B7%20npham22%20Pham_AddressBook%20Wiki.png)**
