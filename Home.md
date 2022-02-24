@@ -1,8 +1,11 @@
 **Description**
 
-State of System: 
+State of System: The AddressEntry class, AddressBook class, AddressBookApplication class, and Menu class are working. The MenuTest class is not working due to it having user input being blocked when testing, but the AddressEntryTest and AddressBookTest classes are working. 
 
 List of Classes:
+AddressEntry class puts each contact as individual instances.
+AddressBook class collects all AddressEntry instances into an ArrayList.
+Menu class displays the menu to the application and process user input.
 
 **[JavaDoc URL](https://github.com/npham22/Pham_AddressBook/blob/1c84abe28190d65a0ab3fb6b3a0c9c13aae6098b/docs/index.html)**
 
