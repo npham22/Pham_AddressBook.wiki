@@ -14,6 +14,6 @@ AddressBookApplication is where the main method is run.
 
 **Working Screenshots**
 
-**Commit History**
+**[Commit History](blank)**
 
 **Demonstrate Project**
