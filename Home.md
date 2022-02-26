@@ -32,7 +32,9 @@ D.4) Work Instance 4
 **Section E: Commit History**
 **![Commit History](https://github.com/npham22/Pham_AddressBook/blob/086927f20271fbe0a6e6eee74d31626031638adb/docs/Screenshot%202022-02-24%20at%2013-05-15%20npham22%20Pham_AddressBook.png)**  
 
-[Code Tree](https://github.com/npham22/Pham_AddressBook/blob/76aa0201dd70281975cf1d1e6afb11404e0e1f56/docs/Screenshot%202022-02-24%20at%2011-59-15%20Home%20%C2%B7%20npham22%20Pham_AddressBook%20Wiki.png)
+Code Tree
+
+![Code Tree Picture](https://github.com/npham22/Pham_AddressBook/blob/76aa0201dd70281975cf1d1e6afb11404e0e1f56/docs/Screenshot%202022-02-24%20at%2011-59-15%20Home%20%C2%B7%20npham22%20Pham_AddressBook%20Wiki.png)
 
 **Section F: Demonstrate Project**
 [Project Demonstration Video](https://youtu.be/tqPTbm0TSQY)
